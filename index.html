@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style/style.css" />
+
+    <title>Evaluation Javascript</title>
+
+    <!-- FontAwesome -->
+    <script
+      src="https://kit.fontawesome.com/707f08755a.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Leaflet  -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- AOS  -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- scripts -->
+    <script src="./script/meteo.js" defer></script>
+    <script src="./script/script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Evaluation Javascript</h1>
+    </header>
+
+    <aside>
+      <!-- Div météo AOS -->
+      <div class="cardMeteo" data-aos="fade-up" data-aos-duration="1000">
+        <h1 class="cardMeteo__titre">Météo du Jour</h1>
+        <i class="fa-solid fa-cloud-sun"></i>
+        <button>Charger</button>
+      </div>
+    </aside>
+
+    <main>
+      <h1>Nos Profils près de chez vous</h1>
+      <section class="profils"></section>
+      <section id="map"></section>
+    </main>
+
+    <footer></footer>
+
+    <!-- Initialisation AOS -->
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
